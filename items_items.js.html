@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="utf-8">
+    <title>items/items.js - Documentation</title>
+    
+    
+    <script src="scripts/prettify/prettify.js"></script>
+    <script src="scripts/prettify/lang-css.js"></script>
+    <!--[if lt IE 9]>
+      <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+    <![endif]-->
+    <link type="text/css" rel="stylesheet" href="styles/prettify.css">
+    <link type="text/css" rel="stylesheet" href="styles/jsdoc.css">
+    <script src="scripts/nav.js" defer></script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<input type="checkbox" id="nav-trigger" class="nav-trigger" />
+<label for="nav-trigger" class="navicon-button x">
+  <div class="navicon"></div>
+</label>
+
+<label for="nav-trigger" class="overlay"></label>
+
+<nav >
+    
+    <input type="text" id="nav-search" placeholder="Search" />
+    
+    
+    <h2><a href="index.html">Home</a></h2><h3>Namespaces</h3><ul><li><a href="actions.html">actions</a><ul class='members'><li data-type='member'><a href="actions.html#.Audio">Audio</a></li><li data-type='member'><a href="actions.html#.BusEvent">BusEvent</a></li><li data-type='member'><a href="actions.html#.CoreUtil">CoreUtil</a></li><li data-type='member'><a href="actions.html#.Ephemeris">Ephemeris</a></li><li data-type='member'><a href="actions.html#.Exec">Exec</a></li><li data-type='member'><a href="actions.html#.HTTP">HTTP</a></li><li data-type='member'><a href="actions.html#.Log">Log</a></li><li data-type='member'><a href="actions.html#.NotificationAction">NotificationAction</a></li><li data-type='member'><a href="actions.html#.Ping">Ping</a></li><li data-type='member'><a href="actions.html#.Semantics">Semantics</a></li><li data-type='member'><a href="actions.html#.Things">Things</a></li><li data-type='member'><a href="actions.html#.Voice">Voice</a></li></ul><ul class='methods'><li data-type='method'><a href="actions.html#.get">get</a></li><li data-type='method'><a href="actions.html#.notificationBuilder">notificationBuilder</a></li><li data-type='method'><a href="actions.html#.thingActions">thingActions</a></li></ul></li><li><a href="cache.html">cache</a><ul class='members'><li data-type='member'><a href="cache.html#.private">private</a></li><li data-type='member'><a href="cache.html#.shared">shared</a></li></ul></li><li><a href="environment.html">environment</a><ul class='methods'><li data-type='method'><a href="environment.html#.isFileBasedScript">isFileBasedScript</a></li><li data-type='method'><a href="environment.html#.useProviderRegistries">useProviderRegistries</a></li></ul></li><li><a href="items.html">items</a><ul class='methods'><li data-type='method'><a href="items.html#.NAME">NAME</a></li><li data-type='method'><a href="items.html#.addItem">addItem</a></li><li data-type='method'><a href="items.html#.existsItem">existsItem</a></li><li data-type='method'><a href="items.html#.getItem">getItem</a></li><li data-type='method'><a href="items.html#.getItems">getItems</a></li><li data-type='method'><a href="items.html#.getItemsByTag">getItemsByTag</a></li><li data-type='method'><a href="items.html#.removeItem">removeItem</a></li><li data-type='method'><a href="items.html#.replaceItem">replaceItem</a></li><li data-type='method'><a href="items.html#.safeItemName">safeItemName</a></li></ul></li><li><a href="items.itemChannelLink.html">itemChannelLink</a><ul class='methods'><li data-type='method'><a href="items.itemChannelLink.html#.addItemChannelLink">addItemChannelLink</a></li><li data-type='method'><a href="items.itemChannelLink.html#.getItemChannelLink">getItemChannelLink</a></li><li data-type='method'><a href="items.itemChannelLink.html#.removeItemChannelLink">removeItemChannelLink</a></li><li data-type='method'><a href="items.itemChannelLink.html#.removeLinksForItem">removeLinksForItem</a></li><li data-type='method'><a href="items.itemChannelLink.html#.removeOrphanedItemChannelLinks">removeOrphanedItemChannelLinks</a></li><li data-type='method'><a href="items.itemChannelLink.html#.replaceItemChannelLink">replaceItemChannelLink</a></li></ul></li><li><a href="items.metadata.html">metadata</a><ul class='methods'><li data-type='method'><a href="items.metadata.html#.addMetadata">addMetadata</a></li><li data-type='method'><a href="items.metadata.html#.getMetadata">getMetadata</a></li><li data-type='method'><a href="items.metadata.html#.removeMetadata">removeMetadata</a></li><li data-type='method'><a href="items.metadata.html#.replaceMetadata">replaceMetadata</a></li></ul></li><li><a href="log.html">log</a><ul class='members'><li data-type='member'><a href="log.html#.LOGGER_PREFIX">LOGGER_PREFIX</a></li></ul><ul class='methods'><li data-type='method'><a href="log.html#.newLogger">newLogger</a></li></ul></li><li><a href="osgi.html">osgi</a><ul class='methods'><li data-type='method'><a href="osgi.html#.findServices">findServices</a></li><li data-type='method'><a href="osgi.html#.getService">getService</a></li></ul></li><li><a href="rules.html">rules</a><ul class='methods'><li data-type='method'><a href="rules.html#.JSRule">JSRule</a></li><li data-type='method'><a href="rules.html#.SwitchableJSRule">SwitchableJSRule</a></li><li data-type='method'><a href="rules.html#.isEnabled">isEnabled</a></li><li data-type='method'><a href="rules.html#.removeRule">removeRule</a></li><li data-type='method'><a href="rules.html#.runRule">runRule</a></li><li data-type='method'><a href="rules.html#.setEnabled">setEnabled</a></li><li data-type='method'><a href="rules.html#.when">when</a></li></ul></li><li><a href="things.html">things</a><ul class='methods'><li data-type='method'><a href="things.html#.getThing">getThing</a></li><li data-type='method'><a href="things.html#.getThings">getThings</a></li></ul></li><li><a href="time.html">time</a><ul class='methods'><li data-type='method'><a href="time.html#.javaInstantToJsInstant">javaInstantToJsInstant</a></li><li data-type='method'><a href="time.html#.javaZDTToJsZDT">javaZDTToJsZDT</a></li><li data-type='method'><a href="time.html#.toInstant">toInstant</a></li><li data-type='method'><a href="time.html#.toZDT">toZDT</a></li></ul></li><li><a href="triggers.html">triggers</a><ul class='methods'><li data-type='method'><a href="triggers.html#.ChannelEventTrigger">ChannelEventTrigger</a></li><li data-type='method'><a href="triggers.html#.DateTimeTrigger">DateTimeTrigger</a></li><li data-type='method'><a href="triggers.html#.GenericCronTrigger">GenericCronTrigger</a></li><li data-type='method'><a href="triggers.html#.GenericEventTrigger">GenericEventTrigger</a></li><li data-type='method'><a href="triggers.html#.GroupCommandTrigger">GroupCommandTrigger</a></li><li data-type='method'><a href="triggers.html#.GroupStateChangeTrigger">GroupStateChangeTrigger</a></li><li data-type='method'><a href="triggers.html#.GroupStateUpdateTrigger">GroupStateUpdateTrigger</a></li><li data-type='method'><a href="triggers.html#.ItemCommandTrigger">ItemCommandTrigger</a></li><li data-type='method'><a href="triggers.html#.ItemStateChangeTrigger">ItemStateChangeTrigger</a></li><li data-type='method'><a href="triggers.html#.ItemStateUpdateTrigger">ItemStateUpdateTrigger</a></li><li data-type='method'><a href="triggers.html#.PIDTrigger">PIDTrigger</a></li><li data-type='method'><a href="triggers.html#.PWMTrigger">PWMTrigger</a></li><li data-type='method'><a href="triggers.html#.SystemStartlevelTrigger">SystemStartlevelTrigger</a></li><li data-type='method'><a href="triggers.html#.ThingStatusChangeTrigger">ThingStatusChangeTrigger</a></li><li data-type='method'><a href="triggers.html#.ThingStatusUpdateTrigger">ThingStatusUpdateTrigger</a></li><li data-type='method'><a href="triggers.html#.TimeOfDayTrigger">TimeOfDayTrigger</a></li></ul></li><li><a href="utils.html">utils</a><ul class='members'><li data-type='member'><a href="utils.html#.OPENHAB_JS_VERSION">OPENHAB_JS_VERSION</a></li></ul><ul class='methods'><li data-type='method'><a href="utils.html#.dumpObject">dumpObject</a></li><li data-type='method'><a href="utils.html#.javaListToJsArray">javaListToJsArray</a></li><li data-type='method'><a href="utils.html#.javaMapToJsMap">javaMapToJsMap</a></li><li data-type='method'><a href="utils.html#.javaMapToJsObj">javaMapToJsObj</a></li><li data-type='method'><a href="utils.html#.javaSetToJsArray">javaSetToJsArray</a></li><li data-type='method'><a href="utils.html#.javaSetToJsSet">javaSetToJsSet</a></li><li data-type='method'><a href="utils.html#.jsArrayToJavaList">jsArrayToJavaList</a></li><li data-type='method'><a href="utils.html#.jsArrayToJavaSet">jsArrayToJavaSet</a></li><li data-type='method'><a href="utils.html#.jsSetToJavaSet">jsSetToJavaSet</a></li><li data-type='method'><a href="utils.html#.randomUUID">randomUUID</a></li></ul></li></ul><h3>Classes</h3><ul><li><a href="ConditionBuilder.html">ConditionBuilder</a><ul class='methods'><li data-type='method'><a href="ConditionBuilder.html#stateOfItem">stateOfItem</a></li><li data-type='method'><a href="ConditionBuilder.html#then">then</a></li></ul></li><li><a href="ConditionConf.html">ConditionConf</a><ul class='methods'><li data-type='method'><a href="ConditionConf.html#then">then</a></li></ul></li><li><a href="FunctionConditionConf.html">FunctionConditionConf</a><ul class='methods'><li data-type='method'><a href="FunctionConditionConf.html#then">then</a></li></ul></li><li><a href="ItemStateConditionConf.html">ItemStateConditionConf</a><ul class='methods'><li data-type='method'><a href="ItemStateConditionConf.html#in">in</a></li><li data-type='method'><a href="ItemStateConditionConf.html#is">is</a></li><li data-type='method'><a href="ItemStateConditionConf.html#isOff">isOff</a></li><li data-type='method'><a href="ItemStateConditionConf.html#isOn">isOn</a></li><li data-type='method'><a href="ItemStateConditionConf.html#then">then</a></li></ul></li><li><a href="JSCache.html">JSCache</a><ul class='methods'><li data-type='method'><a href="JSCache.html#exists">exists</a></li><li data-type='method'><a href="JSCache.html#get">get</a></li><li data-type='method'><a href="JSCache.html#put">put</a></li><li data-type='method'><a href="JSCache.html#remove">remove</a></li></ul></li><li><a href="NotificationBuilder.html">NotificationBuilder</a><ul class='methods'><li data-type='method'><a href="NotificationBuilder.html#addActionButton">addActionButton</a></li><li data-type='method'><a href="NotificationBuilder.html#addUserId">addUserId</a></li><li data-type='method'><a href="NotificationBuilder.html#hide">hide</a></li><li data-type='method'><a href="NotificationBuilder.html#logOnly">logOnly</a></li><li data-type='method'><a href="NotificationBuilder.html#send">send</a></li><li data-type='method'><a href="NotificationBuilder.html#withIcon">withIcon</a></li><li data-type='method'><a href="NotificationBuilder.html#withMediaAttachmentUrl">withMediaAttachmentUrl</a></li><li data-type='method'><a href="NotificationBuilder.html#withOnClickAction">withOnClickAction</a></li><li data-type='method'><a href="NotificationBuilder.html#withReferenceId">withReferenceId</a></li><li data-type='method'><a href="NotificationBuilder.html#withTag">withTag</a></li><li data-type='method'><a href="NotificationBuilder.html#withTitle">withTitle</a></li></ul></li><li><a href="OperationBuilder.html">OperationBuilder</a><ul class='methods'><li data-type='method'><a href="OperationBuilder.html#build">build</a></li><li data-type='method'><a href="OperationBuilder.html#copyAndSendState">copyAndSendState</a></li><li data-type='method'><a href="OperationBuilder.html#copyState">copyState</a></li><li data-type='method'><a href="OperationBuilder.html#inGroup">inGroup</a></li><li data-type='method'><a href="OperationBuilder.html#postIt">postIt</a></li><li data-type='method'><a href="OperationBuilder.html#postUpdate">postUpdate</a></li><li data-type='method'><a href="OperationBuilder.html#send">send</a></li><li data-type='method'><a href="OperationBuilder.html#sendIt">sendIt</a></li><li data-type='method'><a href="OperationBuilder.html#sendOff">sendOff</a></li><li data-type='method'><a href="OperationBuilder.html#sendOn">sendOn</a></li><li data-type='method'><a href="OperationBuilder.html#sendToggle">sendToggle</a></li></ul></li><li><a href="OperationBuilder.CopyStateOperation.html">CopyStateOperation</a><ul class='methods'><li data-type='method'><a href="OperationBuilder.CopyStateOperation.html#and">and</a></li><li data-type='method'><a href="OperationBuilder.CopyStateOperation.html#fromItem">fromItem</a></li><li data-type='method'><a href="OperationBuilder.CopyStateOperation.html#toItem">toItem</a></li></ul></li><li><a href="OperationBuilder.OperationConfig.html">OperationConfig</a><ul class='methods'><li data-type='method'><a href="OperationBuilder.OperationConfig.html#build">build</a></li><li data-type='method'><a href="OperationBuilder.OperationConfig.html#inGroup">inGroup</a></li></ul></li><li><a href="OperationBuilder.SendCommandOrUpdateOperation.html">SendCommandOrUpdateOperation</a><ul class='methods'><li data-type='method'><a href="OperationBuilder.SendCommandOrUpdateOperation.html#and">and</a></li><li data-type='method'><a href="OperationBuilder.SendCommandOrUpdateOperation.html#toItem">toItem</a></li><li data-type='method'><a href="OperationBuilder.SendCommandOrUpdateOperation.html#toItems">toItems</a></li></ul></li><li><a href="OperationBuilder.TimingItemStateOperation.html">TimingItemStateOperation</a></li><li><a href="OperationBuilder.ToggleOperation.html">ToggleOperation</a><ul class='methods'><li data-type='method'><a href="OperationBuilder.ToggleOperation.html#and">and</a></li><li data-type='method'><a href="OperationBuilder.ToggleOperation.html#doToggle">doToggle</a></li><li data-type='method'><a href="OperationBuilder.ToggleOperation.html#toItem">toItem</a></li></ul></li><li><a href="Quantity.html">Quantity</a><ul class='methods'><li data-type='method'><a href="Quantity.html#add">add</a></li><li data-type='method'><a href="Quantity.html#divide">divide</a></li><li data-type='method'><a href="Quantity.html#equal">equal</a></li><li data-type='method'><a href="Quantity.html#greaterThan">greaterThan</a></li><li data-type='method'><a href="Quantity.html#greaterThanOrEqual">greaterThanOrEqual</a></li><li data-type='method'><a href="Quantity.html#lessThan">lessThan</a></li><li data-type='method'><a href="Quantity.html#lessThanOrEqual">lessThanOrEqual</a></li><li data-type='method'><a href="Quantity.html#multiply">multiply</a></li><li data-type='method'><a href="Quantity.html#subtract">subtract</a></li><li data-type='method'><a href="Quantity.html#toUnit">toUnit</a></li></ul></li><li><a href="QuantityError.html">QuantityError</a></li><li><a href="RuleBuilder.html">RuleBuilder</a><ul class='methods'><li data-type='method'><a href="RuleBuilder.html#when">when</a></li></ul></li><li><a href="TriggerBuilder.html">TriggerBuilder</a><ul class='methods'><li data-type='method'><a href="TriggerBuilder.html#channel">channel</a></li><li data-type='method'><a href="TriggerBuilder.html#cron">cron</a></li><li data-type='method'><a href="TriggerBuilder.html#dateTime">dateTime</a></li><li data-type='method'><a href="TriggerBuilder.html#item">item</a></li><li data-type='method'><a href="TriggerBuilder.html#memberOf">memberOf</a></li><li data-type='method'><a href="TriggerBuilder.html#system">system</a></li><li data-type='method'><a href="TriggerBuilder.html#thing">thing</a></li><li data-type='method'><a href="TriggerBuilder.html#timeOfDay">timeOfDay</a></li></ul></li><li><a href="TriggerBuilder.ChannelTriggerConfig.html">ChannelTriggerConfig</a><ul class='methods'><li data-type='method'><a href="TriggerBuilder.ChannelTriggerConfig.html#to">to</a></li><li data-type='method'><a href="TriggerBuilder.ChannelTriggerConfig.html#triggered">triggered</a></li></ul></li><li><a href="TriggerBuilder.CronTriggerConfig.html">CronTriggerConfig</a></li><li><a href="TriggerBuilder.DateTimeTriggerConfig.html">DateTimeTriggerConfig</a><ul class='methods'><li data-type='method'><a href="TriggerBuilder.DateTimeTriggerConfig.html#timeOnly">timeOnly</a></li><li data-type='method'><a href="TriggerBuilder.DateTimeTriggerConfig.html#withOffset">withOffset</a></li></ul></li><li><a href="TriggerBuilder.ItemTriggerConfig.html">ItemTriggerConfig</a><ul class='methods'><li data-type='method'><a href="TriggerBuilder.ItemTriggerConfig.html#changed">changed</a></li><li data-type='method'><a href="TriggerBuilder.ItemTriggerConfig.html#for">for</a></li><li data-type='method'><a href="TriggerBuilder.ItemTriggerConfig.html#from">from</a></li><li data-type='method'><a href="TriggerBuilder.ItemTriggerConfig.html#fromOff">fromOff</a></li><li data-type='method'><a href="TriggerBuilder.ItemTriggerConfig.html#fromOn">fromOn</a></li><li data-type='method'><a href="TriggerBuilder.ItemTriggerConfig.html#receivedCommand">receivedCommand</a></li><li data-type='method'><a href="TriggerBuilder.ItemTriggerConfig.html#receivedUpdate">receivedUpdate</a></li><li data-type='method'><a href="TriggerBuilder.ItemTriggerConfig.html#to">to</a></li><li data-type='method'><a href="TriggerBuilder.ItemTriggerConfig.html#toOff">toOff</a></li><li data-type='method'><a href="TriggerBuilder.ItemTriggerConfig.html#toOn">toOn</a></li></ul></li><li><a href="TriggerBuilder.SystemTriggerConfig.html">SystemTriggerConfig</a><ul class='methods'><li data-type='method'><a href="TriggerBuilder.SystemTriggerConfig.html#ruleEngineStarted">ruleEngineStarted</a></li><li data-type='method'><a href="TriggerBuilder.SystemTriggerConfig.html#rulesLoaded">rulesLoaded</a></li><li data-type='method'><a href="TriggerBuilder.SystemTriggerConfig.html#startLevel">startLevel</a></li><li data-type='method'><a href="TriggerBuilder.SystemTriggerConfig.html#startupComplete">startupComplete</a></li><li data-type='method'><a href="TriggerBuilder.SystemTriggerConfig.html#thingsInitialized">thingsInitialized</a></li><li data-type='method'><a href="TriggerBuilder.SystemTriggerConfig.html#userInterfacesStarted">userInterfacesStarted</a></li></ul></li><li><a href="TriggerBuilder.ThingTriggerConfig.html">ThingTriggerConfig</a><ul class='methods'><li data-type='method'><a href="TriggerBuilder.ThingTriggerConfig.html#changed">changed</a></li><li data-type='method'><a href="TriggerBuilder.ThingTriggerConfig.html#from">from</a></li><li data-type='method'><a href="TriggerBuilder.ThingTriggerConfig.html#to">to</a></li><li data-type='method'><a href="TriggerBuilder.ThingTriggerConfig.html#updated">updated</a></li></ul></li><li><a href="TriggerBuilder.TimeOfDayTriggerConfig.html">TimeOfDayTriggerConfig</a></li><li><a href="TriggerBuilder.TriggerConf.html">TriggerConf</a><ul class='methods'><li data-type='method'><a href="TriggerBuilder.TriggerConf.html#if">if</a></li><li data-type='method'><a href="TriggerBuilder.TriggerConf.html#or">or</a></li><li data-type='method'><a href="TriggerBuilder.TriggerConf.html#then">then</a></li></ul></li><li><a href="actions.ScriptExecution.html">ScriptExecution</a><ul class='methods'><li data-type='method'><a href="actions.ScriptExecution.html#.callScript">callScript</a></li><li data-type='method'><a href="actions.ScriptExecution.html#.createTimer">createTimer</a></li></ul></li><li><a href="actions.Transformation.html">Transformation</a><ul class='methods'><li data-type='method'><a href="actions.Transformation.html#.transform">transform</a></li><li data-type='method'><a href="actions.Transformation.html#.transformRaw">transformRaw</a></li></ul></li><li><a href="items.Item.html">Item</a><ul class='methods'><li data-type='method'><a href="items.Item.html#addGroups">addGroups</a></li><li data-type='method'><a href="items.Item.html#addTags">addTags</a></li><li data-type='method'><a href="items.Item.html#getMetadata">getMetadata</a></li><li data-type='method'><a href="items.Item.html#postToggleUpdate">postToggleUpdate</a></li><li data-type='method'><a href="items.Item.html#postUpdate">postUpdate</a></li><li data-type='method'><a href="items.Item.html#removeGroups">removeGroups</a></li><li data-type='method'><a href="items.Item.html#removeMetadata">removeMetadata</a></li><li data-type='method'><a href="items.Item.html#removeTags">removeTags</a></li><li data-type='method'><a href="items.Item.html#replaceMetadata">replaceMetadata</a></li><li data-type='method'><a href="items.Item.html#sendCommand">sendCommand</a></li><li data-type='method'><a href="items.Item.html#sendCommandIfDifferent">sendCommandIfDifferent</a></li><li data-type='method'><a href="items.Item.html#sendDecreaseCommand">sendDecreaseCommand</a></li><li data-type='method'><a href="items.Item.html#sendIncreaseCommand">sendIncreaseCommand</a></li><li data-type='method'><a href="items.Item.html#sendToggleCommand">sendToggleCommand</a></li></ul></li><li><a href="items.ItemPersistence.html">ItemPersistence</a><ul class='members'><li data-type='member'><a href="items.ItemPersistence.html#.RiemannType">RiemannType</a></li></ul><ul class='methods'><li data-type='method'><a href="items.ItemPersistence.html"></a></li><li data-type='method'><a href="items.ItemPersistence.html"></a></li><li data-type='method'><a href="items.ItemPersistence.html"></a></li><li data-type='method'><a href="items.ItemPersistence.html#averageBetween">averageBetween</a></li><li data-type='method'><a href="items.ItemPersistence.html#averageSince">averageSince</a></li><li data-type='method'><a href="items.ItemPersistence.html#averageUntil">averageUntil</a></li><li data-type='method'><a href="items.ItemPersistence.html#changedBetween">changedBetween</a></li><li data-type='method'><a href="items.ItemPersistence.html#changedSince">changedSince</a></li><li data-type='method'><a href="items.ItemPersistence.html#changedUntil">changedUntil</a></li><li data-type='method'><a href="items.ItemPersistence.html#countBetween">countBetween</a></li><li data-type='method'><a href="items.ItemPersistence.html#countSince">countSince</a></li><li data-type='method'><a href="items.ItemPersistence.html#countStateChangesBetween">countStateChangesBetween</a></li><li data-type='method'><a href="items.ItemPersistence.html#countStateChangesSince">countStateChangesSince</a></li><li data-type='method'><a href="items.ItemPersistence.html#countStateChangesUntil">countStateChangesUntil</a></li><li data-type='method'><a href="items.ItemPersistence.html#countUntil">countUntil</a></li><li data-type='method'><a href="items.ItemPersistence.html#deltaBetween">deltaBetween</a></li><li data-type='method'><a href="items.ItemPersistence.html#deltaSince">deltaSince</a></li><li data-type='method'><a href="items.ItemPersistence.html#deltaUntil">deltaUntil</a></li><li data-type='method'><a href="items.ItemPersistence.html#deviationBetween">deviationBetween</a></li><li data-type='method'><a href="items.ItemPersistence.html#deviationSince">deviationSince</a></li><li data-type='method'><a href="items.ItemPersistence.html#deviationUntil">deviationUntil</a></li><li data-type='method'><a href="items.ItemPersistence.html#evolutionRateBetween">evolutionRateBetween</a></li><li data-type='method'><a href="items.ItemPersistence.html#evolutionRateSince">evolutionRateSince</a></li><li data-type='method'><a href="items.ItemPersistence.html#evolutionRateUntil">evolutionRateUntil</a></li><li data-type='method'><a href="items.ItemPersistence.html#getAllStatesBetween">getAllStatesBetween</a></li><li data-type='method'><a href="items.ItemPersistence.html#getAllStatesSince">getAllStatesSince</a></li><li data-type='method'><a href="items.ItemPersistence.html#getAllStatesUntil">getAllStatesUntil</a></li><li data-type='method'><a href="items.ItemPersistence.html#lastChange">lastChange</a></li><li data-type='method'><a href="items.ItemPersistence.html#lastUpdate">lastUpdate</a></li><li data-type='method'><a href="items.ItemPersistence.html#maximumBetween">maximumBetween</a></li><li data-type='method'><a href="items.ItemPersistence.html#maximumSince">maximumSince</a></li><li data-type='method'><a href="items.ItemPersistence.html#maximumUntil">maximumUntil</a></li><li data-type='method'><a href="items.ItemPersistence.html#medianBetween">medianBetween</a></li><li data-type='method'><a href="items.ItemPersistence.html#medianSince">medianSince</a></li><li data-type='method'><a href="items.ItemPersistence.html#medianUntil">medianUntil</a></li><li data-type='method'><a href="items.ItemPersistence.html#minimumBetween">minimumBetween</a></li><li data-type='method'><a href="items.ItemPersistence.html#minimumSince">minimumSince</a></li><li data-type='method'><a href="items.ItemPersistence.html#minimumUntil">minimumUntil</a></li><li data-type='method'><a href="items.ItemPersistence.html#nextChange">nextChange</a></li><li data-type='method'><a href="items.ItemPersistence.html#nextState">nextState</a></li><li data-type='method'><a href="items.ItemPersistence.html#nextUpdate">nextUpdate</a></li><li data-type='method'><a href="items.ItemPersistence.html#persist">persist</a></li><li data-type='method'><a href="items.ItemPersistence.html#persistedState">persistedState</a></li><li data-type='method'><a href="items.ItemPersistence.html#previousState">previousState</a></li><li data-type='method'><a href="items.ItemPersistence.html#removeAllStatesBetween">removeAllStatesBetween</a></li><li data-type='method'><a href="items.ItemPersistence.html#removeAllStatesSince">removeAllStatesSince</a></li><li data-type='method'><a href="items.ItemPersistence.html#removeAllStatesUntil">removeAllStatesUntil</a></li><li data-type='method'><a href="items.ItemPersistence.html#riemannSumBetween">riemannSumBetween</a></li><li data-type='method'><a href="items.ItemPersistence.html#riemannSumSince">riemannSumSince</a></li><li data-type='method'><a href="items.ItemPersistence.html#riemannSumUntil">riemannSumUntil</a></li><li data-type='method'><a href="items.ItemPersistence.html#sumBetween">sumBetween</a></li><li data-type='method'><a href="items.ItemPersistence.html#sumSince">sumSince</a></li><li data-type='method'><a href="items.ItemPersistence.html#sumUntil">sumUntil</a></li><li data-type='method'><a href="items.ItemPersistence.html#updatedBetween">updatedBetween</a></li><li data-type='method'><a href="items.ItemPersistence.html#updatedSince">updatedSince</a></li><li data-type='method'><a href="items.ItemPersistence.html#updatedUntil">updatedUntil</a></li><li data-type='method'><a href="items.ItemPersistence.html#varianceBetween">varianceBetween</a></li><li data-type='method'><a href="items.ItemPersistence.html#varianceSince">varianceSince</a></li><li data-type='method'><a href="items.ItemPersistence.html#varianceUntil">varianceUntil</a></li></ul></li><li><a href="items.ItemSemantics.html">ItemSemantics</a></li><li><a href="items.PersistedItem.html">PersistedItem</a></li><li><a href="items.PersistedState.html">PersistedState</a></li><li><a href="items.TimeSeries.html">TimeSeries</a><ul class='methods'><li data-type='method'><a href="items.TimeSeries.html#add">add</a></li></ul></li><li><a href="items.itemChannelLink.ItemChannelLink.html">ItemChannelLink</a></li><li><a href="items.metadata.ItemMetadata.html">ItemMetadata</a></li><li><a href="log.Logger.html">Logger</a><ul class='methods'><li data-type='method'><a href="log.Logger.html#atLevel">atLevel</a></li><li data-type='method'><a href="log.Logger.html#debug">debug</a></li><li data-type='method'><a href="log.Logger.html#error">error</a></li><li data-type='method'><a href="log.Logger.html#info">info</a></li><li data-type='method'><a href="log.Logger.html#trace">trace</a></li><li data-type='method'><a href="log.Logger.html#warn">warn</a></li></ul></li><li><a href="things.Thing.html">Thing</a><ul class='methods'><li data-type='method'><a href="things.Thing.html#setEnabled">setEnabled</a></li><li data-type='method'><a href="things.Thing.html#setLabel">setLabel</a></li><li data-type='method'><a href="things.Thing.html#setLocation">setLocation</a></li><li data-type='method'><a href="things.Thing.html#setProperty">setProperty</a></li></ul></li></ul>
+    
+</nav>
+
+<div id="main">
+    
+    <h1 class="page-title">items/items.js</h1>
+    
+
+    
+
+
+
+    
+    <section>
+        <article>
+            <pre class="prettyprint source linenums"><code>/**
+ * Items namespace.
+ * This namespace handles querying and updating openHAB Items.
+ * @namespace items
+ */
+
+const osgi = require('../osgi');
+const utils = require('../utils');
+const log = require('../log')('items');
+const { _toOpenhabPrimitiveType, _isQuantity, _getItemName } = require('../helpers');
+const cache = require('../cache');
+const time = require('../time');
+const environment = require('../environment');
+
+const { OnOffType, events } = require('@runtime');
+const itemRegistry = environment.useProviderRegistries()
+  ? require('@runtime/provider').itemRegistry
+  : require('@runtime').itemRegistry;
+
+const { _stateOrNull, _numericStateOrNull, _quantityStateOrNull, _isNullOrUndefined, _boolStateOrNull } = require('./helpers');
+const metadata = require('./metadata');
+const itemChannelLink = require('./itemchannellink');
+const ItemPersistence = require('./item-persistence');
+const ItemSemantics = require('./item-semantics');
+const TimeSeries = require('./time-series');
+
+const itemBuilderFactory = osgi.getService('org.openhab.core.items.ItemBuilderFactory');
+const ItemDTOMapper = Java.type('org.openhab.core.items.dto.ItemDTOMapper');
+const ItemDTO = Java.type('org.openhab.core.items.dto.ItemDTO');
+const GroupItemDTO = Java.type('org.openhab.core.items.dto.GroupItemDTO');
+const GroupFunctionDTO = Java.type('org.openhab.core.items.dto.GroupFunctionDTO');
+
+// typedefs need to be global for TypeScript to fully work
+/**
+ * @typedef {object} ItemConfig configuration describing an Item
+ * @property {string} type the type of the Item
+ * @property {string} name Item name for the Item to create
+ * @property {string} [label] the label for the Item
+ * @property {string} [category] the category (icon) for the Item
+ * @property {string[]} [groups] an array of groups the Item is a member of
+ * @property {string[]} [tags] an array of tags for the Item
+ * @property {object} [group] group configuration, only applicable if type is `Group`
+ * @property {string} group.type the type of the Group, such as `Switch` or `Number`
+ * @property {string} [group.function] the group function, such as 'EQUALITY' or `AND`
+ * @property {string[]} [group.parameters] optional parameters for the group function, e.g. `ON` and `OFF` for the `AND` function
+ * @property {string|object} [channels] for single channel link a string or for multiple an object { channeluid: configuration }; configuration is an object
+ * @property {*} [metadata] either object `{ namespace: value }` or `{ namespace: `{@link ItemMetadata}` }`
+ * @property {string} [format] short form for the stateDescription metadata's pattern configuration
+ * @property {string} [unit] short form for the unit metadata's value
+ * @property {boolean} [autoupdate] short form for the autoupdate metadata's value
+ */
+/**
+ * @typedef {import('./metadata').ItemMetadata} ItemMetadata
+ * @private
+ */
+/**
+ * @typedef {import('@js-joda/core').ZonedDateTime} ZonedDateTime
+ * @private
+ */
+/**
+ * @typedef {import('@js-joda/core').Instant} Instant
+ * @private
+ */
+/**
+ * @typedef {import('@js-joda/core').Duration} Duration
+ * @private
+ */
+/**
+ * @typedef {import('../quantity').Quantity} Quantity
+ * @private
+ */
+
+/**
+ * Class representing an openHAB Item
+ *
+ * @memberof items
+ * @hideconstructor
+ */
+class Item {
+  /**
+   * Create an Item, wrapping a native Java openHAB Item. Don't use this constructor, instead call {@link getItem}.
+   * @param {HostItem} rawItem Java Item from Host
+   */
+  constructor (rawItem) {
+    if (typeof rawItem === 'undefined') {
+      throw Error('Supplied Item is undefined');
+    }
+    /**
+     * raw Java {@link https://www.openhab.org/javadoc/latest/org/openhab/core/items/item org.openhab.core.items.Item}
+     * @type {HostItem}
+     */
+    this.rawItem = rawItem;
+
+    /**
+     * Access historical states for this Item {@link items.ItemPersistence}
+     * @type {ItemPersistence}
+     */
+    this.persistence = new ItemPersistence(rawItem);
+
+    /**
+     * Access Semantic information of this Item {@link items.ItemSemantics}
+     * @type {ItemSemantics}
+     */
+    this.semantics = new ItemSemantics(rawItem, getItem);
+  }
+
+  /**
+   * Type of Item: the Simple (without package) name of the Java Item type, such as 'Switch'.
+   * @type {string}
+   */
+  get type () {
+    return this.rawItem.getType().toString();
+  }
+
+  /**
+   * Type of the Group, if this Item is a Group and has a type, else `null`.
+   * @type {string|null}
+   */
+  get groupType () {
+    if (this.type !== 'Group') return null;
+    const baseItem = this.rawItem.getBaseItem();
+    return (baseItem !== null) ? baseItem.getType().toString() : null;
+  }
+
+  /**
+   * Name of Item
+   * @type {string}
+   */
+  get name () {
+    return this.rawItem.getName();
+  }
+
+  /**
+   * Label attached to Item
+   * @type {string}
+   */
+  get label () {
+    return this.rawItem.getLabel();
+  }
+
+  /**
+   * String representation of the Item state.
+   * @type {string}
+   */
+  get state () {
+    return _stateOrNull(this.rawState);
+  }
+
+  /**
+   * Numeric representation of Item state, or `null` if state is not numeric
+   * @type {number|null}
+   */
+  get numericState () {
+    return _numericStateOrNull(this.rawState, this.type);
+  }
+
+  /**
+   * Item state as {@link Quantity} or `null` if state is not Quantity-compatible or Quantity would be unit-less (without unit)
+   * @type {Quantity|null}
+   */
+  get quantityState () {
+    return _quantityStateOrNull(this.rawState);
+  }
+
+  /**
+   * Item state as boolean or `null` if state is not boolean-compatible.
+   * @type {boolean|null}
+   */
+  get boolState () {
+    if (this.type === 'Group') {
+      if (!this.groupType) return null;
+      return _boolStateOrNull(this.rawState, this.groupType);
+    }
+    return _boolStateOrNull(this.rawState, this.type);
+  }
+
+  /**
+   * Raw state of Item, as a Java {@link https://www.openhab.org/javadoc/latest/org/openhab/core/types/state State object}
+   * @type {HostState}
+   */
+  get rawState () {
+    return this.rawItem.getState();
+  }
+
+  /**
+   * String representation of the previous state of the Item or `null` if no previous state is available.
+   * @type {string|null}
+   */
+  get previousState () {
+    return _stateOrNull(this.previousRawState);
+  }
+
+  /**
+   * Numeric representation of Item previous state, or `null` if state is not numeric or not available.
+   * @type {number|null}
+   */
+  get previousNumericState () {
+    return _numericStateOrNull(this.previousRawState, this.type);
+  }
+
+  /**
+   * Previous item state as {@link Quantity} or `null` if state is not Quantity-compatible, Quantity would be unit-less (without unit) or not available.
+   * @type {Quantity|null}
+   */
+  get previousQuantityState () {
+    return _quantityStateOrNull(this.previousRawState);
+  }
+
+  /**
+    * Previous raw state of Item, as a Java {@link https://www.openhab.org/javadoc/latest/org/openhab/core/types/state State object} or `null` if previous state not available.
+   * @type {HostState|null}
+   */
+  get previousRawState () {
+    return this.rawItem.getLastState();
+  }
+
+  /**
+   * The time the state was last updated as ZonedDateTime or `null` if no timestamp is available.
+   * @type {time.ZonedDateTime|null}
+   */
+  get lastStateUpdateTimestamp () {
+    const timestamp = this.rawItem.getLastStateUpdate();
+    if (timestamp == null) return null;
+    return time.javaZDTToJsZDT(timestamp);
+  }
+
+  /**
+   * The time the state was last updated as Instant or `null` if no timestamp is available.
+   * @type {time.Instant|null}
+   */
+  get lastStateUpdateInstant () {
+    const timestamp = this.rawItem.getLastStateUpdate();
+    if (timestamp == null) return null;
+    return time.javaInstantToJsInstant(timestamp.toInstant());
+  }
+
+  /**
+   * The time the state was last changed as ZonedDateTime or `null` if no timestamp is available.
+   * @type {time.ZonedDateTime|null}
+   */
+  get lastStateChangeTimestamp () {
+    const timestamp = this.rawItem.getLastStateChange();
+    if (timestamp == null) return null;
+    return time.javaZDTToJsZDT(timestamp);
+  }
+
+  /**
+   * The time the state was last changed as Instant or `null` if no timestamp is available.
+   * @type {time.Instant|null}
+   */
+  get lastStateChangeInstant () {
+    const timestamp = this.rawItem.getLastStateChange();
+    if (timestamp == null) return null;
+    return time.javaInstantToJsInstant(timestamp.toInstant());
+  }
+
+  /**
+   * Members / children / direct descendents of the current group Item (as returned by 'getMembers()'). Must be a group Item.
+   * @type {Item[]}
+   */
+  get members () {
+    return utils.javaSetToJsArray(this.rawItem.getMembers()).map(raw => new Item(raw));
+  }
+
+  /**
+   * All descendents of the current group Item (as returned by 'getAllMembers()'). Must be a group Item.
+   * @type {Item[]}
+   */
+  get descendents () {
+    return utils.javaSetToJsArray(this.rawItem.getAllMembers()).map(raw => new Item(raw));
+  }
+
+  /**
+   * Whether this Item is uninitialized (`true` if it has not been initialized).
+   * @type {boolean}
+   */
+  get isUninitialized () {
+    return _isNullOrUndefined(this.rawState);
+  }
+
+  /**
+   * Gets metadata of a single namespace or of all namespaces from this Item.
+   *
+   * @example
+   * // Get metadata of ALL namespaces
+   * var meta = Item.getMetadata();
+   * var namespaces = Object.keys(meta); // Get metadata namespaces
+   * // Get metadata of a single namespace
+   * meta = Item.getMetadata('expire');
+   *
+   * @see items.metadata.getMetadata
+   * @param {string} [namespace] name of the metadata: if provided, only metadata of this namespace is returned, else all metadata is returned
+   * @returns {{ namespace: ItemMetadata }|ItemMetadata|null} all metadata as an object with the namespaces as properties OR metadata of a single namespace or `null` if that namespace doesn't exist; the metadata itself is of type {@link ItemMetadata}
+   */
+  getMetadata (namespace) {
+    return metadata.getMetadata(this.name, namespace);
+  }
+
+  /**
+   * Updates or adds metadata of a single namespace to this Item.
+   *
+   * If metadata is not provided by this script or the ManagedMetadataProvider, it is not editable and a warning is logged.
+   *
+   * @see items.metadata.replaceMetadata
+   * @param {string} namespace name of the metadata
+   * @param {string} value value for this metadata
+   * @param {object} [configuration] optional metadata configuration
+   * @returns {ItemMetadata|null} old {@link items.metadata.ItemMetadata} or `null` if the Item has no metadata with the given name
+   */
+  replaceMetadata (namespace, value, configuration) {
+    return metadata.replaceMetadata(this.name, namespace, value, configuration);
+  }
+
+  /**
+   * Removes metadata of a single namespace or of all namespaces from a given Item.
+   *
+   * @see items.metadata.removeMetadata
+   * @param {string} [namespace] name of the metadata: if provided, only metadata of this namespace is removed, else all metadata is removed
+   * @returns {ItemMetadata|null} removed {@link items.metadata.ItemMetadata} OR `null` if the Item has no metadata under the given namespace or all metadata was removed
+   */
+  removeMetadata (namespace) {
+    return metadata.removeMetadata(this.name, namespace);
+  }
+
+  /**
+   * Sends a command to the Item.
+   *
+   * @example
+   * // Turn on the Hallway lights
+   * items.getItem('HallwayLight').sendCommand('ON');
+   * // Turn on the Hallway lights for at least 5 minutes, if they were on before, keep them on, otherwise turn them off
+   * items.getItem('HallwayLight').sendCommand('ON', time.Duration.ofMinutes(5));
+   * // Turn on the Hallway lights for 5 minutes, then turn them off
+   * items.getItem('HallwayLight').sendCommand('ON', time.Duration.ofMinutes(5), 'OFF');
+   *
+   * @param {string|number|ZonedDateTime|Instant|Quantity|HostState|null} value the value of the command to send, such as 'ON'
+   * @param {Duration} [expire] optional duration (see {@link https://js-joda.github.io/js-joda/class/packages/core/src/Duration.js~Duration.html JS-Joda: Duration}) after which the command expires and the Item is commanded back to its previous state or `onExpire`
+   * @param {string|number|ZonedDateTime|Instant|Quantity|HostState} [onExpire] the optional value of the command to apply on expire, default is the current state
+   * @see sendCommandIfDifferent
+   * @see postUpdate
+   */
+  sendCommand (value, expire, onExpire) {
+    if (expire !== undefined) {
+      const CACHE_KEY = this.name + '-command-expire-timeoutId';
+      if (cache.private.exists(CACHE_KEY)) {
+        log.debug('Cancelling existing command expire timer for {}.', this.name);
+        clearTimeout(cache.private.remove(CACHE_KEY));
+      }
+      if (onExpire === undefined) onExpire = this.state;
+      log.debug('Scheduling command expire timer for {}, will apply command {} on expire.', this.name, onExpire);
+      const timeoutId = setTimeout((item, command, expiredCommand) => {
+        log.debug('Command {} for {} expired: Applying command {}', expiredCommand, item.name, command);
+        item.sendCommand(command);
+      }, expire.toMillis(), this, onExpire, value);
+      cache.private.put(CACHE_KEY, timeoutId);
+    }
+    events.sendCommand(this.rawItem, _toOpenhabPrimitiveType(value));
+  }
+
+  /**
+   * Sends a command to the Item, but only if the current state is not what is being sent.
+   *
+   * @param {string|number|ZonedDateTime|Instant|Quantity|HostState} value the value of the command to send, such as 'ON'
+   * @returns {boolean} true if the command was sent, false otherwise
+   * @see sendCommand
+   */
+  sendCommandIfDifferent (value) {
+    // value and current state both are Quantity and have equal value
+    if (_isQuantity(value) &amp;&amp; this.quantityState !== null) {
+      if (value.equal(this.quantityState)) {
+        return false;
+      }
+    }
+
+    // value and current state are both numeric and have equal value
+    if (typeof value === 'number' &amp;&amp; this.numericState !== null) {
+      if (value === this.numericState) {
+        return false;
+      }
+    }
+
+    // value is number as string and current state is numeric and both are equal
+    if (typeof value === 'string' &amp;&amp; !isNaN(value) &amp;&amp; this.numericState !== null) {
+      if (parseFloat(value) === this.numericState) {
+        return false;
+      }
+    }
+
+    // stringified value and string state are equal
+    value = _toOpenhabPrimitiveType(value);
+    if (value.toString() === this.state) {
+      return false;
+    }
+
+    // else send the command
+    this.sendCommand(value);
+    return true;
+  }
+
+  /**
+   * Increase the value of this Item to the given value by sending a command, but only if the current state is less than that value.
+   *
+   * @param {number|Quantity|HostState} value the value of the command to send, such as 'ON'
+   * @return {boolean} true if the command was sent, false otherwise
+   */
+  sendIncreaseCommand (value) {
+    // value and current state both are Quantity and value is less than or equal current state
+    if (_isQuantity(value) &amp;&amp; this.quantityState !== null) {
+      if (value.lessThanOrEqual(this.quantityState)) {
+        log.debug('sendIncreaseCommand: Ignoring command {} for Item {} with state {}', value, this.name, this.state);
+        return false;
+      }
+    }
+
+    // value and current state are both numeric and value is less than or equal current state
+    if (typeof value === 'number' &amp;&amp; this.numericState !== null) {
+      if (value &lt;= this.numericState) {
+        log.debug('sendIncreaseCommand: Ignoring command {} for Item {} with state {}', value, this.name, this.state);
+        return false;
+      }
+    }
+
+    // else send the command
+    log.debug('sendIncreaseCommand: Sending command {} to Item {} with state {}', value, this.name, this.state);
+    this.sendCommand(value);
+    return true;
+  }
+
+  /**
+   * Decreases the value of this Item to the given value by sending a command, but only if the current state is greater than that value.
+   *
+   * @param {number|Quantity|HostState} value the value of the command to send, such as 'ON'
+   * @return {boolean} true if the command was sent, false otherwise
+   */
+  sendDecreaseCommand (value) {
+    // value and current state both are Quantity and value is greater than or equal current state
+    if (_isQuantity(value) &amp;&amp; this.quantityState !== null) {
+      if (value.greaterThanOrEqual(this.quantityState)) {
+        log.debug('sendDecreaseCommand: Ignoring command {} for Item {} with state {}', value, this.name, this.state);
+        return false;
+      }
+    }
+
+    // value and current state are both numeric and value is greater than or equal current state
+    if (typeof value === 'number' &amp;&amp; this.numericState !== null) {
+      if (value >= this.numericState) {
+        log.debug('sendDecreaseCommand: Ignoring command {} for Item {} with state {}', value, this.name, this.state);
+        return false;
+      }
+    }
+
+    // else send the command
+    log.debug('sendDecreaseCommand: Sending command {} to Item {} with state {}', value, this.name, this.state);
+    this.sendCommand(value);
+    return true;
+  }
+
+  /**
+   * Calculates the toggled state of this Item.
+   * For Items like Color and Dimmer, getStateAs(OnOffType) is used and the toggle calculated of that.
+   *
+   * @ignore
+   * @returns the toggled state (e.g. 'OFF' if the Item is 'ON')
+   * @throws error if the Item is uninitialized or is a type that doesn't make sense to toggle
+   */
+  getToggleState () {
+    if (this.isUninitialized) {
+      throw Error('Cannot toggle uninitialized Items');
+    }
+    switch (this.type) {
+      case 'Player' :
+        return this.state === 'PAUSE' ? 'PLAY' : 'PAUSE';
+      case 'Contact' :
+        return this.state === 'OPEN' ? 'CLOSED' : 'OPEN';
+      default: {
+        const oldState = this.rawItem.getStateAs(OnOffType);
+        if (oldState) {
+          return oldState.toString() === 'ON' ? 'OFF' : 'ON';
+        } else {
+          throw Error('Toggle not supported for Items of type ' + this.type);
+        }
+      }
+    }
+  }
+
+  /**
+   * Sends a command to flip the Item's state (e.g. if it is 'ON' an 'OFF' command is sent).
+   * @throws error if the Item is uninitialized or a type that cannot be toggled or commanded
+   */
+  sendToggleCommand () {
+    if (this.type === 'Contact') {
+      throw Error('Cannot command Contact Items');
+    }
+    this.sendCommand(this.getToggleState());
+  }
+
+  /**
+   * Posts an update to flip the Item's state (e.g. if it is 'ON' an 'OFF'
+   * update is posted).
+   * @throws error if the Item is uninitialized or a type that cannot be toggled
+   */
+  postToggleUpdate () {
+    this.postUpdate(this.getToggleState());
+  }
+
+  /**
+   * Posts an update to the Item.
+   *
+   * @param {string|number|ZonedDateTime|Instant|Quantity|HostState|null} value the value of the command to send, such as 'ON'
+   * @see postToggleUpdate
+   * @see sendCommand
+   */
+  postUpdate (value) {
+    events.postUpdate(this.rawItem, _toOpenhabPrimitiveType(value));
+  }
+
+  /**
+   * Gets the names of the groups this Item is member of.
+   * @returns {string[]}
+   */
+  get groupNames () {
+    return utils.javaListToJsArray(this.rawItem.getGroupNames());
+  }
+
+  /**
+   * Adds groups to this Item
+   * @param {...string|...Item} groupNamesOrItems one or more names of the groups (or the group Items themselves)
+   */
+  addGroups (...groupNamesOrItems) {
+    const groupNames = groupNamesOrItems.map((x) => (typeof x === 'string') ? x : x.name);
+    this.rawItem.addGroupNames(groupNames);
+    itemRegistry.update(this.rawItem);
+  }
+
+  /**
+   * Removes groups from this Item
+   * @param {...string|...Item} groupNamesOrItems one or more names of the groups (or the group Items themselves)
+   */
+  removeGroups (...groupNamesOrItems) {
+    const groupNames = groupNamesOrItems.map((x) => (typeof x === 'string') ? x : x.name);
+    for (const groupName of groupNames) {
+      this.rawItem.removeGroupName(groupName);
+    }
+    itemRegistry.update(this.rawItem);
+  }
+
+  /**
+   * Gets the tags from this Item
+   * @type {string[]}
+   */
+  get tags () {
+    return utils.javaSetToJsArray(this.rawItem.getTags());
+  }
+
+  /**
+   * Adds tags to this Item
+   * @param {...string} tagNames names of the tags to add
+   */
+  addTags (...tagNames) {
+    this.rawItem.addTags(tagNames);
+    itemRegistry.update(this.rawItem);
+  }
+
+  /**
+   * Removes tags from this Item
+   * @param {...string} tagNames names of the tags to remove
+   */
+  removeTags (...tagNames) {
+    for (const tagName of tagNames) {
+      this.rawItem.removeTag(tagName);
+    }
+    itemRegistry.update(this.rawItem);
+  }
+
+  toString () {
+    return this.rawItem.toString();
+  }
+}
+
+/**
+ * Creates a new Item object.
+ * This Item is not registered with any provider and therefore cannot be accessed.
+ *
+ * @private
+ * @param {ItemConfig} itemConfig the Item config describing the Item
+ * @returns {Item} {@link items.Item}
+ * @throws {Error} if {@link ItemConfig} is invalid, e.g. {@link ItemConfig}.name or {@link ItemConfig}.type is not set
+ */
+function _createItem (itemConfig) {
+  if (typeof itemConfig.name !== 'string' || typeof itemConfig.type !== 'string') throw Error('itemConfig.name or itemConfig.type not set');
+  itemConfig.name = safeItemName(itemConfig.name);
+  const isGroup = itemConfig.type === 'Group';
+
+  const dto = isGroup ? new GroupItemDTO() : new ItemDTO();
+
+  dto.type = itemConfig.type; // non-null
+  dto.name = itemConfig.name; // non-null
+  dto.label = itemConfig.label || null; // nullable
+  dto.category = itemConfig.category || null; // nullable
+  if (Array.isArray(itemConfig.tags)) {
+    dto.tags = utils.jsArrayToJavaSet(itemConfig.tags);
+  }
+  if (Array.isArray(itemConfig.groups)) {
+    dto.groupNames = utils.jsArrayToJavaList(itemConfig.groups);
+  }
+
+  const groupConfig = itemConfig.group;
+  if (isGroup &amp;&amp; typeof groupConfig === 'object' &amp;&amp; typeof groupConfig.type === 'string') {
+    dto.groupType = itemConfig.group.type;
+    if (typeof groupConfig.function === 'string') {
+      const functionDto = new GroupFunctionDTO();
+      functionDto.name = groupConfig.function;
+      if (Array.isArray(groupConfig.parameters)) {
+        functionDto.params = groupConfig.parameters;
+      }
+      dto.function = functionDto;
+    }
+  }
+
+  const item = ItemDTOMapper.map(dto, itemBuilderFactory);
+
+  return new Item(item);
+}
+
+/**
+ * Creates a new Item.
+ *
+ * If this is called from file-based scripts, the Item is registered with the ScriptedItemProvider and shares the same lifecycle as the script.
+ * You can still persist the Item permanently in this case by setting the `persist` parameter to `true`.
+ * If this is called from UI-based scripts, the Item is stored to the ManagedItemProvider and independent of the script's lifecycle.
+ *
+ * @memberof items
+ * @param {ItemConfig} itemConfig the Item config describing the Item
+ * @param {boolean} [persist=false] whether to persist the Item permanently (only respected for file-based scripts)
+ * @returns {Item} {@link Item}
+ * @throws {Error} if {@link ItemConfig} is invalid, e.g. {@link ItemConfig}.name or {@link ItemConfig}.type is not set
+ * @throws {Error} if an Item with the same name already exists
+ */
+function addItem (itemConfig, persist = false) {
+  const addPermanent = persist &amp;&amp; environment.useProviderRegistries();
+
+  const item = _createItem(itemConfig);
+  try {
+    if (addPermanent) {
+      itemRegistry.addPermanent(item.rawItem);
+    } else {
+      itemRegistry.add(item.rawItem);
+    }
+  } catch (e) {
+    if (e instanceof Java.type('java.lang.IllegalArgumentException')) {
+      throw new Error(`Cannot add Item ${itemConfig.name}: already exists`);
+    } else {
+      throw e; // re-throw other errors
+    }
+  }
+
+  if (!itemConfig.metadata) itemConfig.metadata = {};
+  if (itemConfig.format) {
+    itemConfig.metadata.stateDescription = {
+      value: '',
+      configuration: { pattern: itemConfig.format }
+    };
+  }
+  if (itemConfig.unit) {
+    itemConfig.metadata.unit = itemConfig.unit;
+  }
+  if (typeof itemConfig.autoupdate === 'boolean') {
+    itemConfig.metadata.autoupdate = itemConfig.autoupdate;
+  }
+
+  const metadataMethod = environment.useProviderRegistries() ? metadata.addMetadata : metadata.replaceMetadata;
+  if (typeof itemConfig.metadata === 'object') {
+    const namespaces = Object.keys(itemConfig.metadata);
+    for (const namespace of namespaces) {
+      const namespaceValue = itemConfig.metadata[namespace];
+      log.debug('addItem: Processing metadata namespace {}', namespace);
+      if (typeof namespaceValue === 'object') { // namespace as key and { value: 'string', configuration: object } as value
+        metadataMethod(itemConfig.name, namespace, namespaceValue.value, namespaceValue.configuration ?? namespaceValue.config, addPermanent);
+      } else { // namespace as key and it's value as value
+        metadataMethod(itemConfig.name, namespace, namespaceValue.toString(), {}, addPermanent);
+      }
+    }
+  }
+
+  const itemChannelLinkMethod = environment.useProviderRegistries() ? itemChannelLink.addItemChannelLink : itemChannelLink.replaceItemChannelLink;
+  if (itemConfig.type !== 'Group') {
+    if (typeof itemConfig.channels === 'string') { // single channel link with string
+      itemChannelLinkMethod(itemConfig.name, itemConfig.channels, {}, addPermanent);
+    } else if (typeof itemConfig.channels === 'object') { // multiple/complex channel links with channel as key and config object as value
+      const channels = Object.keys(itemConfig.channels);
+      for (const i in channels) itemChannelLinkMethod(itemConfig.name, channels[i], itemConfig.channels[channels[i]], addPermanent);
+    }
+  }
+
+  return getItem(itemConfig.name);
+}
+
+/**
+ * Removes an Item from openHAB. The Item is removed immediately and cannot be recovered.
+ *
+ * @memberof items
+ * @param {string|Item} itemOrItemName the Item or the name of the Item to remove
+ * @returns {Item|null} the Item that has been removed or `null` if no Item has been found, or it cannot be removed
+ */
+function removeItem (itemOrItemName) {
+  const itemName = _getItemName(itemOrItemName);
+  const rawItem = itemRegistry.remove(itemName);
+  if (rawItem === null) return null;
+  return new Item(rawItem);
+}
+
+/**
+ * Replaces (or adds) an Item.
+ * If an Item exists with the same name, it will be removed and a new Item with
+ * the supplied parameters will be created in its place. If an Item does not exist with this name, a new
+ * Item will be created with the supplied parameters.
+ *
+ * This function can be useful in scripts which create a static set of Items which may need updating either
+ * periodically, during startup or even during development of the script. Using fixed Item names will ensure
+ * that the Items remain up-to-date, but won't fail with issues related to duplicate Items.
+ * When using file-based scripts, it is recommended to use {@link items.addItem} instead.
+ *
+ * @memberof items
+ * @param {ItemConfig} itemConfig the Item config describing the Item
+ * @returns {Item|null} the old Item or `null` if it did not exist
+ * @throws {Error} {@link ItemConfig}.name or {@link ItemConfig}.type not set
+ * @throws failed to create Item
+ */
+function replaceItem (itemConfig) {
+  const item = getItem(itemConfig.name, true);
+  if (item !== null) { // Item already exists
+    removeItem(itemConfig.name);
+  }
+  addItem(itemConfig);
+  return item;
+}
+
+/**
+ * Whether an Item with the given name exists.
+ * @memberof items
+ * @param {string} name the name of the Item
+ * @returns {boolean} whether the Item exists
+ */
+function existsItem (name) {
+  try {
+    itemRegistry.getItem(name);
+    return true;
+  } catch (e) {
+    return false;
+  }
+}
+
+/**
+ * Gets an openHAB Item.
+ * @memberof items
+ * @param {string} name the name of the Item
+ * @param {boolean} [nullIfMissing=false] whether to return null if the Item cannot be found (default is to throw an {@link https://www.openhab.org/javadoc/latest/org/openhab/core/items/itemnotfoundexception ItemNotFoundException})
+ * @returns {Item} {@link items.Item} Item or `null` if `nullIfMissing` is true and Item is missing
+ */
+function getItem (name, nullIfMissing = false) {
+  try {
+    return new Item(itemRegistry.getItem(name));
+  } catch (e) {
+    if (nullIfMissing) {
+      return null;
+    } else {
+      throw e;
+    }
+  }
+}
+
+/**
+ * Gets all openHAB Items.
+ *
+ * @memberof items
+ * @returns {Item[]} {@link items.Item}[]: all Items
+ */
+function getItems () {
+  return utils.javaSetToJsArray(itemRegistry.getItems()).map(i => new Item(i));
+}
+
+/**
+ * Gets all openHAB Items with a specific tag.
+ *
+ * @memberof items
+ * @param {string[]} tagNames an array of tags to match against
+ * @returns {Item[]} {@link items.Item}[]: the Items with a tag that is included in the passed tags
+ */
+function getItemsByTag (...tagNames) {
+  return utils.javaSetToJsArray(itemRegistry.getItemsByTag(tagNames)).map(i => new Item(i));
+}
+
+/**
+ * Helper function to ensure an Item name is valid. All invalid characters are replaced with an underscore.
+ * @memberof items
+ * @param {string} s the name to make value
+ * @returns {string} a valid Item name
+ */
+const safeItemName = (s) => s
+  .replace(/["']/g, '') // delete
+  .replace(/[^a-zA-Z0-9]/g, '_'); // replace with underscore
+
+const itemProperties = {
+  safeItemName,
+  existsItem,
+  getItem,
+  getItems,
+  addItem,
+  getItemsByTag,
+  replaceItem,
+  removeItem,
+  Item,
+  metadata,
+  itemChannelLink,
+  /**
+   * @type {RiemannType}
+   */
+  RiemannType: ItemPersistence.RiemannType,
+  TimeSeries
+};
+
+/**
+ * Gets an openHAB Item by name directly on the {@link items} namespace.
+ * Equivalent to {@link items.getItem}
+ *
+ * @example
+ * // retrieve item by name directly on the items namespace
+ * console.log(items.KitchenLight.state) // returns 'ON'
+ * // equivalent to
+ * console.log(items.getItem('KitchenLight').state) // returns 'ON'
+ *
+ * @name NAME
+ * @memberof items
+ * @function
+ * @returns {Item|null} {@link items.Item} Item or `null` if Item is missing
+ */
+module.exports = new Proxy(itemProperties, {
+  get: function (target, prop) {
+    return target[prop] || target.getItem(prop, true);
+  }
+});
+</code></pre>
+        </article>
+    </section>
+
+
+
+
+    
+    
+</div>
+
+<br class="clear">
+
+<footer>
+    Documentation generated by <a href="https://github.com/jsdoc3/jsdoc">JSDoc 4.0.4</a> on Thu Sep 25 2025 12:37:15 GMT+0000 (Coordinated Universal Time) using the <a href="https://github.com/clenemt/docdash">docdash</a> theme.
+</footer>
+
+<script>prettyPrint();</script>
+<script src="scripts/polyfill.js"></script>
+<script src="scripts/linenumber.js"></script>
+
+<script src="scripts/search.js" defer></script>
+
+
+
+</body>
+</html>
